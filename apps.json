@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-19",
+  "updated_at": "2026-11-30",
   "apps": [
     {
       "slug": "launcher",
@@ -306,6 +306,30 @@
       "ver": "v1.0.4",
       "size": "0.3 MB",
       "apk": "https://github.com/TheodoreNguyenSa/tncointv/releases/download/v1.0.4/TNCoinTV-ToanNguyen-v1.0.4.apk"
+    },
+    {
+      "slug": "ytmusic",
+      "repo": "ytmusic-tv",
+      "name": {
+        "vi": "Nhạc YouTube TV",
+        "en": "YouTube Music TV"
+      },
+      "sub": {
+        "vi": "Nghe nhạc YouTube Music",
+        "en": "YouTube Music for TV"
+      },
+      "desc": {
+        "vi": "Nghe nhạc YouTube Music trên TV, điều khiển hoàn toàn bằng remote: lời karaoke từng từ, hàng đợi, yêu thích, lịch sử, playlist riêng, hẹn giờ ngủ. Không cần đăng nhập.",
+        "en": "YouTube Music on your TV, fully remote-controlled: word-by-word karaoke lyrics, queue, favorites, history, local playlists, sleep timer. No sign-in needed."
+      },
+      "code": "5521093",
+      "shots": [
+        "shots/ytmusic-1.jpg",
+        "shots/ytmusic-2.jpg"
+      ],
+      "ver": "v1.1.3",
+      "size": "0.1 MB",
+      "apk": "https://github.com/TheodoreNguyenSa/ytmusic-tv/releases/download/v1.1.3/NhacYouTubeTV-ToanNguyen-v1.1.3.apk"
     }
   ]
 }
