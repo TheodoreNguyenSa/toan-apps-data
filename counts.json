@@ -1,6 +1,7 @@
 {
-  "checked_at": "2026-12-02T07:38:09+10:30",
+  "checked_at": "2026-12-02T11:15:23+10:30",
   "totals": {
+    "all": 467,
     "aussie-citizenship-test": 21,
     "aussie-school-quiz": 50,
     "bang-tin-dashboard": 13,
@@ -9,10 +10,13 @@
     "cleanyourtv-toan": 259,
     "game-hub": 19,
     "kaprekar-tv": 8,
+    "karaoke-tv": 8,
     "mbti-test": 13,
+    "minesweeper": 4,
     "tncointv": 8,
     "trac-nghiem": 11,
-    "all": 430
+    "ytmusic-phone": 6,
+    "ytmusic-tv": 19
   },
   "note": "GitHub release download totals per app (all versions). Includes a few verification downloads by the assistant (see download-counts.json note). Updated daily by the 07:37 counts job."
 }
