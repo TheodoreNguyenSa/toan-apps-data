@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12T07:38:15+10:30",
+  "checked_at": "2026-12-13T07:37:58+10:30",
   "note": "GitHub release download totals per app (all versions). Includes a few verification downloads by the assistant (see download-counts.json note). Updated daily by the 07:37 counts job.",
   "totals": {
     "all": 531,
