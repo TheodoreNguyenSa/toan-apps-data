@@ -1,8 +1,8 @@
 {
- "checked_at": "2026-12-19T07:39:12+10:30",
+ "checked_at": "2026-12-20T07:38:32+10:30",
  "note": "GitHub release download totals per app (all versions). Includes a few verification downloads by the assistant (see download-counts.json note). Updated daily by the 07:37 counts job.",
  "totals": {
-  "all": 590,
+  "all": 592,
   "aussie-citizenship-test": 24,
   "aussie-school-quiz": 53,
   "bang-tin-dashboard": 15,
@@ -18,7 +18,7 @@
   "trac-nghiem": 12,
   "treasurehunt-tv": 5,
   "ytmusic-phone": 6,
-  "ytmusic-tv": 37,
+  "ytmusic-tv": 39,
   "kokoquest-tv": 19
  }
 }
