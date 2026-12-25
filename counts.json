@@ -1,24 +1,24 @@
 {
- "checked_at": "2026-12-25T07:38:45+10:30",
+ "checked_at": "2026-12-26T07:38:30+10:30",
  "note": "GitHub release download totals per app (all versions). Includes a few verification downloads by the assistant (see download-counts.json note). Updated daily by the 07:37 counts job.",
  "totals": {
-  "all": 646,
+  "all": 662,
   "aussie-citizenship-test": 26,
-  "aussie-school-quiz": 57,
-  "bang-tin-dashboard": 15,
+  "aussie-school-quiz": 60,
+  "bang-tin-dashboard": 16,
   "bat-tu": 15,
-  "chess-xiangqi-tv": 25,
-  "cleanyourtv-toan": 329,
-  "game-hub": 31,
+  "chess-xiangqi-tv": 28,
+  "cleanyourtv-toan": 331,
+  "game-hub": 32,
   "kaprekar-tv": 10,
   "karaoke-tv": 10,
   "mbti-test": 15,
   "minesweeper": 7,
   "tncointv": 11,
   "trac-nghiem": 13,
-  "treasurehunt-tv": 7,
+  "treasurehunt-tv": 9,
   "ytmusic-phone": 6,
-  "ytmusic-tv": 43,
+  "ytmusic-tv": 47,
   "kokoquest-tv": 26
  }
 }
